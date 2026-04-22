@@ -16,7 +16,7 @@ export default function Header() {
                         Home
                     </Link>
 
-                    <Link href="/projects/d-agent" className="transition hover:text-gray-900">
+                    <Link href="/projects" className="transition hover:text-gray-900">
                         Projects
                     </Link>
 
