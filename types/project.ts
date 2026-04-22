@@ -3,13 +3,20 @@ export type ProjectLink = {
     href: string;
 };
 
+export type ProjectStatus = "in-progress" | "completed" | "archived";
+
 export type ProjectItem = {
     slug: string;
     title: string;
     summary: string;
     description: string;
 
-    // 추가 (상세 페이지용)
+    // 카드/목록용 추가 정보
+    oneLiner: string;
+    role: string;
+    status: ProjectStatus;
+
+    // 상세 페이지용
     problem: string;
     solution: string;
     features: string[];
