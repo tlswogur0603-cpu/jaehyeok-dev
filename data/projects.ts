@@ -39,7 +39,7 @@ export const projects: ProjectItem[] = [
             },
             {
                 label: "서비스",
-                href: "https://여기에-서비스-링크",
+                href: "https://d-agent.jaehyeok.dev/docs",
             },
         ],
         featured: true,
