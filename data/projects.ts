@@ -31,7 +31,7 @@ export const projects: ProjectItem[] = [
         links: [
             {
                 label: "GitHub",
-                href: "https://github.com/여기에-깃허브-링크",
+                href: "https://github.com/tlswogur0603-cpu/D-Agent",
             },
             {
                 label: "서비스",

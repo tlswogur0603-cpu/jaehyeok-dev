@@ -21,7 +21,7 @@ export default function Header() {
                     </Link>
 
                     <Link
-                        href="https://github.com/여기에-깃허브-아이디"
+                        href="https://github.com/tlswogur0603-cpu"
                         target="_blank"
                         className="rounded-lg border border-gray-300 px-3 py-1.5 transition hover:border-gray-900 hover:text-gray-900"
                     >

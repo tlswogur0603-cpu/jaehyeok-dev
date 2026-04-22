@@ -20,14 +20,14 @@ export default function Footer() {
                     <div className="flex flex-wrap items-center gap-4 text-sm text-gray-600">
 
                         <a
-                            href="mailto:your-email@example.com"
+                            href="mailto:tlswogur0603@gmail.com"
                             className="transition hover:text-gray-900"
                         >
                             Email
                         </a>
 
                         <a
-                            href="https://github.com/your-github"
+                            href="https://github.com/tlswogur0603-cpu"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="transition hover:text-gray-900"
