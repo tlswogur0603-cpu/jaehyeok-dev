@@ -8,13 +8,14 @@ export default function AboutSection() {
                 </div>
 
                 <p className="max-w-3xl text-gray-700 leading-7">
-                    백엔드 구조 설계와 실제 배포 경험을 중심으로 성장하고 있는 개발자입니다.
-                    단순히 기능을 구현하는 것을 넘어, 문제를 정의하고 해결하는 과정에 집중합니다.
+                    기능을 구현하는 것을 넘어,
+                    문제를 정의하고 해결하는 과정에 집중합니다.
                 </p>
 
                 <p className="max-w-3xl text-gray-700 leading-7">
-                    FastAPI 기반 API 설계, Docker 환경 구성, AWS EC2 배포까지 경험하며
-                    실제 서비스 흐름을 이해하는 데 집중했습니다.
+                    FastAPI 기반 API 설계, Docker 환경 구성,
+                    AWS EC2 배포까지 경험하며
+                    서비스의 전체 흐름을 이해하고 구현하고 있습니다.
                 </p>
             </div>
         </section>

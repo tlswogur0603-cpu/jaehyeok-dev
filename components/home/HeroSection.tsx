@@ -6,12 +6,12 @@ export default function HeroSection() {
 
                 <div className="space-y-3">
                     <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-                        안녕하세요, 개발자 신재혁입니다.
+                        문제를 해결하는 백엔드 개발자
                     </h1>
-                    <p className="max-w-2xl text-base leading-7 text-gray-600 sm:text-lg">
+                    {/* <p className="max-w-2xl text-base leading-7 text-gray-600 sm:text-lg">
                         백엔드 구조 설계와 실제 배포 경험을 바탕으로, 문제를 해결하는 제품을 만드는 데
                         집중하고 있습니다.
-                    </p>
+                    </p> */}
                 </div>
 
                 <div className="flex flex-wrap gap-3">
