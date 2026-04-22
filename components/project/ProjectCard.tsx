@@ -7,19 +7,10 @@ type ProjectCardProps = {
 
 export default function ProjectCard({ project }: ProjectCardProps) {
     return (
-        <article
-            className={`rounded-2xl border bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md ${project.featured ? "border-gray-900" : "border-gray-200"
-                }`}
-        >
+        <article className="rounded-2xl border border-gray-200 bg-white p-7 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
             <div className="flex h-full flex-col justify-between gap-6">
                 <div className="space-y-4">
                     <div className="space-y-2">
-                        {project.featured && (
-                            <span className="inline-block rounded-full bg-gray-900 px-3 py-1 text-xs font-semibold text-white">
-                                Featured
-                            </span>
-                        )}
-
                         <h3 className="text-xl font-semibold text-gray-900">
                             {project.title}
                         </h3>
