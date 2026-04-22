@@ -47,10 +47,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                         </p>
                     </div>
 
-                    <p className="line-clamp-2 text-sm leading-6 text-gray-700">
-                        {project.description}
-                    </p>
-
                     <ul className="flex flex-wrap gap-2">
                         {project.techStack.map((tech) => (
                             <li
